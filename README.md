@@ -80,7 +80,8 @@ The refined prompt specifies the person's appearance, path, lighting, environmen
 
 ## 5. Generated Video
 
-https://github.com/user-attachments/assets/1b5eabbb-ca8a-4140-9efe-982f66eaeb62
+[▶ Watch Forest Walk Video](videos/forest_walk.mp4)
+
 
 ## 6. Comparison and Observations
 
