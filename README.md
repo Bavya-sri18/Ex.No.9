@@ -80,8 +80,9 @@ The refined prompt specifies the person's appearance, path, lighting, environmen
 
 ## 5. Generated Video
 
-[▶ Watch Forest Walk Video](videos/forest_walk.mp4)
 
+
+https://github.com/user-attachments/assets/9b8a2831-0d74-4cdd-b632-c38d052569eb
 
 ## 6. Comparison and Observations
 
@@ -151,9 +152,7 @@ The prompt provides the model with a defined color palette, environmental detail
 
 ## 5. Generated Video
 
-Insert or link the video generated using Prompt 3 here.
-
-**Video file / link:** `Add your generated video link here`
+https://github.com/user-attachments/assets/1ace04f1-200d-4faa-90a0-4281ec66919a
 
 ## 6. Comparison and Observations
 
@@ -290,29 +289,6 @@ The prompt is improved by observing the generated output and identifying missing
 8. Iterative refinement is useful for correcting motion, camera, and scene errors.
 9. Video models may introduce visual changes even when the prompt requests continuity.
 10. Actual generated clips must be inspected before assigning similarity or quality ratings.
-
----
-
-# ADVANTAGES
-
-- Video scenes can be created from natural-language descriptions.
-- Different prompt structures can be tested quickly.
-- Camera movement and subject actions can be described without manual animation.
-- Visual styles and atmospheres can be explored.
-- Prompt refinement allows repeated improvement.
-- Useful for storyboarding, concept visualization, presentations, and creative media.
-
-# LIMITATIONS
-
-- Generated motion may appear unnatural or inconsistent.
-- Subjects and objects may change appearance between frames.
-- Camera instructions may not be followed exactly.
-- Complex scenes can contain distortions or unexpected elements.
-- Text and signage in generated videos may be inaccurate.
-- Results vary across models and settings.
-- Some video tools may have duration, resolution, access, or usage limits.
-
----
 
 # DELIVERABLES
 
